@@ -1311,11 +1311,6 @@ a.text-link[aria-current="page"]::after {
 
 
 
-
-
-
-
-
 /* ==================== FEATURED PROJECT SLIDESHOWS ==================== */
 /* Homepage only: existing style guide cards remain unchanged. */
 #projects .project-card {
@@ -1468,3 +1463,24 @@ a.text-link[aria-current="page"]::after {
 
 
 
+/* ==================== PROJECT DIRECTORY PLACEHOLDERS ==================== */
+
+/* Reuse project-art gradients and project-card layout without a slideshow. */
+
+#projects .project-art.project-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+.project-placeholder span {
+  font: 2.5rem var(--font-display);
+}
+
+.project-placeholder p {
+  margin: 0;
+}

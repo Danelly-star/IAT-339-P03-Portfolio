@@ -320,7 +320,191 @@ li {
 }
 
 
+/* ==================== COLOUR PALETTE INSPIRATION ==================== */
 
+.palette-inspiration {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  align-items: center;
+  gap: 2.5rem;
+  margin-top: 3rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--lavender), var(--foam));
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.palette-inspiration figure {
+  margin: 0;
+}
+
+.palette-inspiration img {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 5px solid var(--line);
+}
+
+.palette-inspiration figcaption {
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 0.8rem;
+}
+
+
+/* ==================== IMAGE AS A LINK ==================== */
+
+.image-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  isolation: isolate;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.image-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: filter 0.4s ease;
+}
+
+/* Button overlay */
+
+.image-link-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(248, 246, 240, 0.15);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.image-link-overlay .btn {
+  transform: translateY(10px);
+  transition: transform 0.4s ease;
+}
+
+/* Hover and keyboard focus */
+
+.image-link:hover img,
+.image-link:focus-visible img {
+  filter: blur(5px);
+}
+
+.image-link:hover .image-link-overlay,
+.image-link:focus-visible .image-link-overlay {
+  opacity: 1;
+}
+
+.image-link:hover .image-link-overlay .btn,
+.image-link:focus-visible .image-link-overlay .btn {
+  transform: translateY(0);
+}
+
+/* Prevent the in-text underline animation */
+
+.image-link::before,
+.image-link::after {
+  display: none;
+}
+
+/* Keyboard accessibility */
+
+.image-link:focus-visible {
+  outline: 2px solid var(--iris);
+  outline-offset: 4px;
+}
+
+/* Touchscreen accessibility */
+
+@media (hover: none) {
+  .image-link-overlay {
+    opacity: 1;
+  }
+
+  .image-link-overlay .btn {
+    transform: translateY(0);
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .image-link img,
+  .image-link-overlay,
+  .image-link-overlay .btn {
+    transition: none;
+  }
+}
+
+.palette-inspiration-text h3 {
+  margin: 0.5rem 0 1rem;
+}
+
+.palette-inspiration-text p {
+  margin-bottom: 1rem;
+}
+
+/* Responsive layout for smaller screens */
+
+@media (max-width: 768px) {
+  .palette-inspiration {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.2rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ==================== IMAGE LINK STYLE GUIDE EXAMPLE ==================== */
+
+.image-link-example {
+  padding: 2rem;
+  background: var(--foam);
+  border: 1px dashed var(--lilac);
+  border-radius: 18px;
+}
+
+.image-link-example figure {
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.image-link-example figcaption {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .image-link-example {
+    padding: 1rem;
+  }
+}
 
 /* ==================== GRADIENT EXAMPLES ==================== */
 

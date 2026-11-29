@@ -38,13 +38,14 @@
         <a href="#gradients">Gradients</a>
         <a href="#typography">Typography</a>
         <a href="#links">Text &amp; Links</a>
+        <a href="#image-as-link">Image as a Link</a>
         <a href="#buttons">Buttons</a>
         <a href="#navigation">Navigation</a>
         <a href="#cards">Project Cards</a>
         <a href="#skills">Skills &amp; Tags</a>
         <a href="#forms">Contact Elements</a>
-        <a href="#media">Media &amp; Accessibility</a>
         <a href="#footer">Footer</a>
+        
       </nav>
 
     </aside>
@@ -117,6 +118,7 @@
       </section>
 
       <!-- ==================== COLOUR PALETTE ==================== -->
+
       <section id="colours" class="guide-section">
 
         <div class="section-heading">
@@ -132,10 +134,8 @@
 
           <!-- LAVENDER MIST -->
           <div>
-            <div
-              class="swatch"
-              style="background: #E6E3F4;"
-            ></div>
+            <div class="swatch"
+                style="background: #E6E3F4;"></div>
 
             <p class="swatch-info">
               <strong>Lavender Mist</strong>
@@ -145,10 +145,8 @@
 
           <!-- COASTAL LILAC -->
           <div>
-            <div
-              class="swatch"
-              style="background: #C9C3E8;"
-            ></div>
+            <div class="swatch"
+                style="background: #C9C3E8;"></div>
 
             <p class="swatch-info">
               <strong>Coastal Lilac</strong>
@@ -158,10 +156,8 @@
 
           <!-- OCEAN FOAM -->
           <div>
-            <div
-              class="swatch"
-              style="background: #F8F6F0;"
-            ></div>
+            <div class="swatch"
+                style="background: #F8F6F0;"></div>
 
             <p class="swatch-info">
               <strong>Ocean Foam</strong>
@@ -171,10 +167,8 @@
 
           <!-- DRIFTWOOD -->
           <div>
-            <div
-              class="swatch"
-              style="background: #DCD7E4;"
-            ></div>
+            <div class="swatch"
+                style="background: #DCD7E4;"></div>
 
             <p class="swatch-info">
               <strong>Driftwood</strong>
@@ -184,10 +178,8 @@
 
           <!-- SUNLIT SAND -->
           <div>
-            <div
-              class="swatch"
-              style="background: #F7E8C7;"
-            ></div>
+            <div class="swatch"
+                style="background: #F7E8C7;"></div>
 
             <p class="swatch-info">
               <strong>Sunlit Sand</strong>
@@ -197,15 +189,84 @@
 
           <!-- DEEP IRIS -->
           <div>
-            <div
-              class="swatch"
-              style="background: #4B486D;"
-            ></div>
+            <div class="swatch"
+                style="background: #4B486D;"></div>
 
             <p class="swatch-info">
               <strong>Deep Iris</strong>
               #4B486D · Text and contrast
             </p>
+          </div>
+
+        </div>
+
+
+        <!-- COLOUR PALETTE INSPIRATION -->
+        <div class="palette-inspiration">
+
+          <figure>
+
+            <a class="image-link"
+              href="https://ca.pinterest.com/pin/1138918193305280077/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Coastal Serenity colour palette on Pinterest (opens in a new tab)">
+
+              <img src="img/colorpalette_inspo.jpg"
+                  alt="Coastal Serenity mood board featuring soft
+                  lavender, lilac, cream and pastel yellow colours.">
+
+              <span class="image-link-overlay">
+
+                <span class="btn btn-primary">
+                  View on Pinterest ↗
+                </span>
+
+              </span>
+
+            </a>
+
+            <figcaption>
+              Coastal Serenity colour palette inspiration.
+              Source:
+              <a href="https://ca.pinterest.com/pin/1138918193305280077/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Pinterest
+              </a>.
+            </figcaption>
+
+          </figure>
+
+          <div class="palette-inspiration-text">
+
+            <p class="eyebrow">Design Inspiration</p>
+
+            <h3>Colour Palette Inspiration</h3>
+
+            <p>
+              My portfolio's colour palette was inspired by
+              this Coastal Serenity mood board that I found
+              on Pinterest. I was drawn to the soft lavender
+              tones, warm creams, and subtle pastel yellows
+              because they create a calm, welcoming, and
+              elegant atmosphere.
+            </p>
+
+            <p>
+              I incorporated these colours into my portfolio
+              to create a cohesive visual identity that
+              reflects my creative style without distracting
+              from my project work.
+            </p>
+
+            <p>
+              I also introduced Deep Iris as an additional
+              darker colour to improve text readability and
+              provide stronger contrast against the lighter
+              backgrounds.
+            </p>
+
           </div>
 
         </div>
@@ -398,6 +459,124 @@
       </section>
 
 
+      <!-- ==================== IMAGE AS A LINK ==================== -->
+
+      <section id="image-as-link" class="guide-section">
+
+        <div class="section-heading">
+          <h2>Image as a Link</h2>
+        </div>
+
+        <p>
+          Images can function as interactive links that direct
+          users to external resources, references, and sources
+          of design inspiration.
+        </p>
+
+        <p>
+          When the user hovers over the image, it gradually
+          blurs while a primary button fades into the centre.
+          This provides visual feedback and encourages the
+          user to interact with the image.
+        </p>
+
+        <p>
+          The component reuses the primary button styling
+          to maintain visual consistency throughout the
+          portfolio.
+        </p>
+
+        <p class="small muted">
+          CSS selectors:
+          <code>.image-link</code>,
+          <code>.image-link-overlay</code>,
+          <code>.btn</code>,
+          <code>.btn-primary</code>
+        </p>
+
+
+        <!-- SAMPLE CODE -->
+
+        <p class="component-label">Sample code</p>
+
+        <code class="code-sample">&lt;a class="image-link"
+        href="https://ca.pinterest.com/pin/1138918193305280077/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View colour palette on Pinterest (opens in a new tab)"&gt;
+
+        &lt;img src="img/colorpalette_inspo.jpg"
+            alt="Coastal Serenity colour palette inspiration"&gt;
+
+        &lt;span class="image-link-overlay"&gt;
+
+          &lt;span class="btn btn-primary"&gt;
+            View on Pinterest ↗
+          &lt;/span&gt;
+
+        &lt;/span&gt;
+
+      &lt;/a&gt;</code>
+
+
+        <!-- RENDERED ELEMENTS -->
+
+        <p class="component-label">Rendered elements</p>
+
+        <div class="image-link-example">
+
+          <figure>
+
+            <a class="image-link"
+              href="https://ca.pinterest.com/pin/1138918193305280077/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View colour palette on Pinterest (opens in a new tab)">
+
+              <img src="img/colorpalette_inspo.jpg"
+                  alt="Coastal Serenity colour palette inspiration">
+
+              <span class="image-link-overlay">
+
+                <span class="btn btn-primary">
+                  View on Pinterest ↗
+                </span>
+
+              </span>
+
+            </a>
+
+            <figcaption>
+              Hover over the image to reveal the primary
+              button. Select the image to visit the
+              original Pinterest source.
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
       <!-- ==================== BUTTONS ==================== -->
       <section id="buttons" class="guide-section">
@@ -477,7 +656,7 @@
   &lt;a href=&quot;index.html&quot;&gt;Danelly J.&lt;/a&gt;
 
 
-  &lt;a href=&quot;index.html#projects&quot;&gt;Projects&lt;/a&gt;
+  &lt;a href=&quot;project-directory.html&quot;&gt;Projects&lt;/a&gt;
 
 
 &lt;/nav&gt;</code>
@@ -506,7 +685,7 @@
                 <a href="index.html" class="text-link">Home</a>
 
 
-                <a href="index.html#projects" class="text-link">
+                <a href="project-directory.html" class="text-link">
                   Projects
                 </a>
 

@@ -539,90 +539,318 @@
       
 
 
+          
       <!-- ==================== PROJECT CARDS ==================== -->
+
       <section id="cards" class="guide-section">
+
 
         <div class="section-heading">
           <h2>Project Cards</h2>
         </div>
 
+
         <p>
-          These are deliberately typographic placeholders
-          until original project screenshots and approved
-          process images are ready.
+          Project cards showcase selected portfolio work through
+          automatic image slideshows, short project descriptions,
+          relevant skill tags, and interactive buttons that lead
+          to individual process analysis pages.
         </p>
+
+
+        <p>
+          Each slideshow transitions smoothly between images every
+          three seconds. The gradient frame maintains visual
+          consistency with the portfolio's colour palette, while
+          the pause control allows users to stop the animation.
+        </p>
+
+
+        <p class="small muted">
+          CSS selectors:
+          <code>.project-card</code>,
+          <code>.project-art</code>,
+          <code>.project-slideshow</code>,
+          <code>.slideshow-track</code>,
+          <code>.project-body</code>,
+          <code>.project-tags</code>,
+          <code>.project-action</code>
+        </p>
+
 
         <p class="component-label">Sample code</p>
 
-        <code class="code-sample">&lt;article class=&quot;project-card&quot;&gt;
 
-  &lt;div class=&quot;project-art&quot;&gt;Project image placeholder&lt;/div&gt;
+        <code class="code-sample">&lt;article class="project-card"&gt;
 
-  &lt;div class=&quot;project-body&quot;&gt;&lt;h3&gt;Project title&lt;/h3&gt;&lt;/div&gt;
 
-&lt;/article&gt;</code>
+        &lt;div class="project-art"&gt;
+
+
+          &lt;input class="slideshow-pause" type="checkbox" id="pause-p1"&gt;
+          &lt;label for="pause-example"&gt;Pause slideshow&lt;/label&gt;
+
+
+          &lt;div class="project-slideshow"&gt;
+            &lt;div class="slideshow-track slides-3"&gt;
+
+
+              &lt;img src="img/p1-slide-1.jpg" alt="Character at the kitchen sink"&gt;
+              &lt;img src="img/p1-slide-2.jpg" alt="Character holding oats outdoors"&gt;
+              &lt;img src="img/p1-slide-3.jpg" alt="Dog and ducks beside a pond"&gt;
+              &lt;img src="img/p1-slide-1.jpg" alt="" aria-hidden="true"&gt;
+
+
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+
+        &lt;/div&gt;
+
+
+        &lt;div class="project-body"&gt;
+
+
+          &lt;p class="eyebrow"&gt;3D animated short film&lt;/p&gt;
+
+
+          &lt;h3&gt;Quacker's Quest&lt;/h3&gt;
+
+
+          &lt;p class="small"&gt;Project description&lt;/p&gt;
+
+
+          &lt;div class="project-tags"&gt;
+            &lt;span class="tag"&gt;MAYA&lt;/span&gt;
+            &lt;span class="tag"&gt;ANIMATION&lt;/span&gt;
+          &lt;/div&gt;
+
+
+          &lt;div class="project-action"&gt;
+            &lt;a class="btn btn-secondary" href="quackers-quest.html"&gt;
+              View Process Analysis
+              &lt;span aria-hidden="true"&gt;→&lt;/span&gt;
+            &lt;/a&gt;
+          &lt;/div&gt;
+
+
+        &lt;/div&gt;
+
+
+      &lt;/article&gt;</code>
+
 
         <p class="component-label">Rendered elements</p>
 
+
         <div class="project-grid">
 
-          <!-- PROJECT 1 -->
+
+          <!-- PROJECT 1: QUACKER'S QUEST -->
           <article class="project-card">
 
+
             <div class="project-art">
-              Quacker's Quest ✧
+
+
+              <input class="slideshow-pause" type="checkbox" id="pause-p1">
+
+
+              <label for="pause-p1"> Pause slideshow</label>
+
+
+              <div class="project-slideshow">
+
+
+                <div class="slideshow-track slides-3">
+
+
+                  <img src="img/p1-slide-1.jpg"
+                      alt="Character at the kitchen sink">
+
+
+                  <img src="img/p1-slide-2.jpg"
+                      alt="Character holding oats outdoors">
+
+
+                  <img src="img/p1-slide-3.jpg"
+                      alt="Dog and ducks beside a pond">
+
+
+                  <img src="img/p1-slide-1.jpg"
+                      alt=""
+                      aria-hidden="true">
+
+
+                </div>
+
+
+              </div>
+
+
             </div>
 
+
             <div class="project-body">
+
 
               <p class="eyebrow">
                 3D animated short film
               </p>
 
+
               <h3>Quacker's Quest</h3>
+
 
               <p class="small">
                 Modeling, animation, and environment
                 work in Autodesk Maya.
               </p>
 
-              <span class="tag">MAYA</span>
-              <span class="tag">ANIMATION</span>
+
+              <div class="project-tags">
+
+
+                <span class="tag">MAYA</span>
+                <span class="tag">ANIMATION</span>
+
+
+              </div>
+
+
+              <div class="project-action">
+
+
+                <a class="btn btn-secondary"
+                  href="quackers-quest.html">
+
+
+                  View Process Analysis
+                  <span aria-hidden="true">→</span>
+
+
+                </a>
+
+
+              </div>
+
 
             </div>
+
 
           </article>
 
-          <!-- PROJECT 2 -->
+
+
+
+          <!-- PROJECT 2: UNREAL ENVIRONMENT -->
           <article class="project-card">
 
+
             <div class="project-art warm">
-              Interactive Worlds ✧
+
+
+              <input class="slideshow-pause"
+                    type="checkbox"
+                    id="guide-pause-p2">
+
+
+              <label for="guide-pause-p2">
+                Pause slideshow
+              </label>
+
+
+              <div class="project-slideshow">
+
+
+                <div class="slideshow-track slides-2">
+
+
+                  <img src="img/p2-slide-1.png"
+                      alt="Unreal mannequin holding a can">
+
+
+                  <img src="img/p2-slide-2.png"
+                      alt="Low-poly house and landscaped environment">
+
+
+                  <img src="img/p2-slide-1.png"
+                      alt=""
+                      aria-hidden="true">
+
+
+                </div>
+
+
+              </div>
+
+
             </div>
 
+
             <div class="project-body">
+
 
               <p class="eyebrow">
                 Interactive environment
               </p>
 
+
               <h3>Unreal Environment</h3>
+
 
               <p class="small">
                 An individual exploration of environments
                 and Blueprint interactions.
               </p>
 
-              <span class="tag">UNREAL ENGINE</span>
-              <span class="tag">BLUEPRINTS</span>
+
+              <div class="project-tags">
+
+
+                <span class="tag">UNREAL ENGINE</span>
+                <span class="tag">BLUEPRINTS</span>
+
+
+              </div>
+
+
+              <div class="project-action">
+
+
+                <a class="btn btn-secondary"
+                  href="interactive-worlds.html">
+
+
+                  View Process Analysis
+                  <span aria-hidden="true">→</span>
+
+
+                </a>
+
+
+              </div>
+
 
             </div>
 
+
           </article>
+
 
         </div>
 
+
       </section>
+
+
+
+
+
+
+
+
+
 
       <!-- ==================== SKILLS AND TAGS ==================== -->
       <section id="skills" class="guide-section">

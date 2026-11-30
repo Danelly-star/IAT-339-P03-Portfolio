@@ -1,12 +1,27 @@
 <!doctype html>
 <html lang="en">
+
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
   <title>Interactive Worlds | Process Analysis</title>
+
+
   <link rel="stylesheet" href="css/main.css">
 </head>
+
+
 <body class="homepage">
+
+
+  <!-- ==================================================
+       MAIN NAVIGATION
+       ================================================== -->
+
+
   <header class="home-nav">
 
 
@@ -16,31 +31,276 @@
 
 
     <nav class="links" aria-label="Main navigation">
-       <a href="index.html#projects" class="text-link">Projects</a>
-      <a href="index.html#about" class="text-link">About</a>
-      <a href="index.html#contact" class="text-link">Contact</a>
+      <a href="project-directory.html" class="text-link">Projects</a>
+      <a href="about.html" class="text-link">About</a>
       <a href="style-guide.html" class="text-link">Style Guide</a>
     </nav>
 
 
   </header>
-  <main class="home-main">
-    <section class="guide-section">
-      <p class="eyebrow">Process Analysis</p>
-      <h1>Interactive Worlds</h1>
-      <p>Process analysis coming soon.</p>
-      <a class="btn btn-secondary" href="index.html#projects">Back to Projects</a>
+
+
+
+
+  <!-- ==================================================
+       MAIN CONTENT
+       ================================================== -->
+
+
+  <main class="home-main case-study" id="main">
+    <a class="text-link" href="project-directory.html">← All projects</a>
+    <header class="case-hero">
+      <p class="eyebrow">02 / Interactive immersive environment</p>
+      <h1>Interactive <em>Worlds</em></h1>
+      <p class="case-copy">For my individual IAT 445 project, I created an interactive Unreal Engine environment where a player changes between human, dog and mouse sizes to recover a dog’s stolen bone. My goal was to make scale meaningful to exploration, rather than simply changing the character’s appearance.</p>
+      <div class="tag-row">
+        <span class="tag">UNREAL ENGINE</span>
+        <span class="tag">BLUEPRINTS</span>
+        <span class="tag">ENVIRONMENT DESIGN</span>
+        <span class="tag">GAMEPLAY</span>
+      </div>
+      <img class="case-cover" src="img/interactive-worlds/MyModeledHouse.png" alt="Stylized house with porch, fence and trees in the Unreal Engine environment">
+      <div class="two-col case-meta">
+        <div>
+          <p class="eyebrow">Context</p>
+          <p>IAT 445 · Simon Fraser University<br>Individual project · Interactive environment</p>
+        </div>
+        <div>
+          <p class="eyebrow">My role</p>
+          <p>Environment modeling, level design, Blueprint scripting, interaction design and storytelling</p>
+        </div>
+      </div>
+      <div class="button-row">
+        <a class="btn btn-primary" href="#outcome">Watch gameplay demo</a>
+        <a class="btn btn-secondary" href="citations.html#iat445">Asset &amp; tutorial credits</a>
+      </div>
+    </header>
+    <nav class="case-nav" aria-label="Case study sections">
+      <a class="text-link" href="#environment">World building</a>
+      <a class="text-link" href="#interaction">Interactions</a>
+      <a class="text-link" href="#puzzle">Gameplay systems</a>
+      <a class="text-link" href="#outcome">Final demo</a>
+    </nav>
+
+
+    <section id="environment" class="guide-section">
+      <p class="eyebrow">01 / World building</p>
+      <div class="section-heading">
+        <h2>Designing a world at three scales</h2>
+      </div>
+      <p class="case-copy">I modeled the house from scratch, using a lake house reference, and assembled the surrounding landscape and interior with sourced assets. Familiar objects such as shelves, doors and boxes become obstacles or pathways depending on the player’s size. I linked keys 1, 2 and 3 to character scale and global time dilation, connecting spatial and temporal changes.</p>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/MyModeledHouse.png">
+            <img src="img/interactive-worlds/MyModeledHouse.png" alt="My original house model within the assembled outdoor environment" loading="lazy">
+          </a>
+          <figcaption class="small muted">My original house model within the assembled outdoor environment</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/scale-blueprint.png">
+            <img src="img/interactive-worlds/scale-blueprint.png" alt="Scale and global time dilation Blueprint (report, p. 13)" loading="lazy">
+          </a>
+          <figcaption class="small muted">Scale and global time dilation Blueprint (report, p. 13)</figcaption>
+        </figure>
+      </div>
     </section>
+
+
+    <section id="interaction" class="guide-section">
+      <p class="eyebrow">02 / Interaction design</p>
+      <div class="section-heading">
+        <h2>Making the environment respond</h2>
+      </div>
+      <p class="case-copy">I used Blueprints to pick up, hold and drop a discarded can into a trash bin. World-space E and F prompts communicate available interactions. For the entrance, I connected character interaction logic to a swinging door and a transition into the interior level. I also used Fracture Mode to make a flower pot break through physical contact.</p>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Character_Interaction.png">
+            <img src="img/interactive-worlds/Character_Interaction.png" alt="First-person character interaction Blueprint" loading="lazy">
+          </a>
+          <figcaption class="small muted">First-person character interaction Blueprint</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Character_PicksandDropsCan.png">
+            <img src="img/interactive-worlds/Character_PicksandDropsCan.png" alt="Can interaction and the F prompt in the environment" loading="lazy">
+          </a>
+          <figcaption class="small muted">Can interaction and the F prompt in the environment</figcaption>
+        </figure>
+      </div>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Opening_DoorModel.png">
+            <img src="img/interactive-worlds/Opening_DoorModel.png" alt="Door actor used for the house entrance" loading="lazy">
+          </a>
+          <figcaption class="small muted">Door actor used for the house entrance</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Door_SwingingOpenBluePrint.png">
+            <img src="img/interactive-worlds/Door_SwingingOpenBluePrint.png" alt="Door swinging animation logic" loading="lazy">
+          </a>
+          <figcaption class="small muted">Door swinging animation logic</figcaption>
+        </figure>
+      </div>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Open_DoorBluePrint.png">
+            <img src="img/interactive-worlds/Open_DoorBluePrint.png" alt="Character logic for opening the door" loading="lazy">
+          </a>
+          <figcaption class="small muted">Character logic for opening the door</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/TeleportDoortoHouse.png">
+            <img src="img/interactive-worlds/TeleportDoortoHouse.png" alt="Transition to the interior level" loading="lazy">
+          </a>
+          <figcaption class="small muted">Transition to the interior level</figcaption>
+        </figure>
+      </div>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/BreakableFlowerPot.png">
+            <img src="img/interactive-worlds/BreakableFlowerPot.png" alt="Flower pot actor setup" loading="lazy">
+          </a>
+          <figcaption class="small muted">Flower pot actor setup</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/BreakableFLowerPot2.png">
+            <img src="img/interactive-worlds/BreakableFLowerPot2.png" alt="Fracture Mode setup for the destructible pot" loading="lazy">
+          </a>
+          <figcaption class="small muted">Fracture Mode setup for the destructible pot</figcaption>
+        </figure>
+      </div>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Interaction_Prompt_PressE.png">
+            <img src="img/interactive-worlds/Interaction_Prompt_PressE.png" alt="E interaction widget" loading="lazy">
+          </a>
+          <figcaption class="small muted">E interaction widget</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Interaction_Prompt_PressF.png">
+            <img src="img/interactive-worlds/Interaction_Prompt_PressF.png" alt="F interaction widget" loading="lazy">
+          </a>
+          <figcaption class="small muted">F interaction widget</figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <section id="puzzle" class="guide-section">
+      <p class="eyebrow">03 / Gameplay systems</p>
+      <div class="section-heading">
+        <h2>Turning objects into a puzzle</h2>
+      </div>
+      <p class="case-copy">The central challenge was making object manipulation serve the story. I implemented movable cardboard boxes and a carrying animation so players could position three boxes using their own judgment. The boxes form a route toward the high shelf; dog size helps with jumping, while mouse size allows entry into the mousehole. I reused the same pickup Blueprint for cheese and the bone, changing their meshes and messages.</p>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/BP_PickBox.png">
+            <img src="img/interactive-worlds/BP_PickBox.png" alt="Cardboard box Blueprint class" loading="lazy">
+          </a>
+          <figcaption class="small muted">Cardboard box Blueprint class</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/Pick,DropBoxBluePrint.png">
+            <img src="img/interactive-worlds/Pick,DropBoxBluePrint.png" alt="Character Blueprint for picking up and placing boxes" loading="lazy">
+          </a>
+          <figcaption class="small muted">Character Blueprint for picking up and placing boxes</figcaption>
+        </figure>
+      </div>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/CarryingAnimationSequence.png">
+            <img src="img/interactive-worlds/CarryingAnimationSequence.png" alt="Carrying animation sequence in Unreal Engine" loading="lazy">
+          </a>
+          <figcaption class="small muted">Carrying animation sequence in Unreal Engine</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/box-puzzle.jpg">
+            <img src="img/interactive-worlds/box-puzzle.jpg" alt="Gameplay demonstration: movable cardboard boxes" loading="lazy">
+          </a>
+          <figcaption class="small muted">Gameplay demonstration: movable cardboard boxes</figcaption>
+        </figure>
+      </div>
+      <div class="two-col case-gallery">
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/shelf-route.jpg">
+            <img src="img/interactive-worlds/shelf-route.jpg" alt="Gameplay demonstration: shelf and elevated mousehole route" loading="lazy">
+          </a>
+          <figcaption class="small muted">Gameplay demonstration: shelf and elevated mousehole route</figcaption>
+        </figure>
+
+
+        <figure class="case-figure">
+          <a href="img/interactive-worlds/PickUpObjects.png">
+            <img src="img/interactive-worlds/PickUpObjects.png" alt="Reusable bone and cheese pickup Blueprint classes" loading="lazy">
+          </a>
+          <figcaption class="small muted">Reusable bone and cheese pickup Blueprint classes</figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <section id="outcome" class="guide-section">
+      <p class="eyebrow">04 / Final outcome</p>
+      <div class="section-heading">
+        <h2>Bringing the mechanics together</h2>
+      </div>
+      <p class="case-copy">The final demonstration combines scale changes, physics, object placement and environmental storytelling into one playable objective. This project strengthened my understanding of how 3D environments can guide player decisions, and how reusable visual scripting can turn static assets into interactive experiences.</p>
+      <figure class="case-figure">
+        <video controls playsinline preload="metadata" poster="img/interactive-worlds/MyModeledHouse.png">
+          <source src="img/interactive-worlds/gameplay-demo.mp4" type="video/mp4">
+          Your browser does not support embedded video. <a href="img/interactive-worlds/gameplay-demo.mp4">Open the gameplay demonstration</a>.
+        </video>
+        <figcaption class="small muted">Final gameplay demonstration · 3 minutes 1 second · Original IAT 445 submission. On-screen annotations explain the mechanics.</figcaption>
+      </figure>
+      <p><a class="text-link" href="img/interactive-worlds/gameplay-demo.mp4">Open the gameplay video directly</a></p>
+    </section>
+    <div class="button-row">
+      <a class="btn btn-secondary" href="project-directory.html">← All projects</a>
+      <a class="btn btn-primary" href="quackers-quest.html">View Quacker’s Quest</a>
+    </div>
   </main>
+
+
   <footer class="portfolio-footer">
+
+
     <div class="footer-main">
 
 
+
+
       <!-- Portfolio branding -->
+
+
       <div class="footer-brand">
+
+
         <a href="index.html" class="footer-logo">
-          <span class="footer-logo-mark" aria-hidden="true">✧</span>
+
+
+          <span class="footer-logo-mark" aria-hidden="true">
+            ✧
+          </span>
+
+
           Danelly J.
+
+
         </a>
 
 
@@ -52,40 +312,102 @@
         <p class="footer-description">
           Creating digital worlds through art and technology.
         </p>
+
+
       </div>
 
 
+
+
       <!-- Footer navigation -->
+
+
       <nav class="footer-column" aria-label="Footer navigation">
+
+
         <h2 class="footer-heading">Explore</h2>
 
 
-        <a href="index.html" class="animated-link text-link">Home</a>
-        <a href="project-directory.html" class="animated-link text-link">Projects</a>
-        <a href="index.html#about" class="animated-link text-link">About</a>
-        <a href="style-guide.html" class="animated-link text-link">Style Guide</a>
-        <a href="citations.html" class="animated-link text-link">Citations</a>
+        <a href="index.html" class="animated-link text-link">
+          Home
+        </a>
+
+
+        <a href="project-directory.html" class="animated-link text-link">
+          Projects
+        </a>
+
+
+        <a href="about.html" class="animated-link text-link">
+          About
+        </a>
+
+
+        <a href="style-guide.html" class="animated-link text-link">
+          Style Guide
+        </a>
+
+
+        <a href="citations.html" class="animated-link text-link">
+          Citations
+        </a>
+
+
       </nav>
 
 
+
+
       <!-- Social media -->
+
+
       <div class="footer-column">
+
+
         <h2 class="footer-heading">Connect</h2>
 
 
         <!-- Replace # with your actual profile URLs -->
-        <a href="#" class="animated-link text-link">LinkedIn ↗</a>
-        <a href="#" class="animated-link text-link">Instagram ↗</a>
+
+
+        <a href="#" class="animated-link text-link">
+          LinkedIn ↗
+        </a>
+
+
+        <a href="#" class="animated-link text-link">
+          Instagram ↗
+        </a>
+
+
       </div>
 
 
     </div>
 
 
+
+
+    <!-- Footer copyright -->
+
+
     <div class="footer-bottom">
+
+
       <p>© 2026 Danelly J. All rights reserved.</p>
+
+
       <p>Designed with creativity &amp; care ✧</p>
+
+
     </div>
+
+
   </footer>
+
+
 </body>
+
+
 </html>
+

@@ -1484,3 +1484,163 @@ a.text-link[aria-current="page"]::after {
 .project-placeholder p {
   margin: 0;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================================
+   REUSABLE PROCESS ANALYSIS
+   ============================================================ */
+
+/* Layout uses existing palette, typography, buttons,
+   tags and two-col grid. */
+
+
+/* ==================== PROJECT HERO ==================== */
+
+.case-hero {
+  margin-top: 1.5rem;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: var(--misty);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+}
+
+.case-copy {
+  max-width: 76ch;
+}
+
+
+/* ==================== IMAGES AND VIDEOS ==================== */
+
+.case-cover,
+.case-figure img,
+.case-figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.case-cover {
+  margin: 1.5rem 0;
+}
+
+
+/* ==================== PROJECT INFORMATION ==================== */
+
+.case-meta {
+  margin: 1.5rem 0;
+}
+
+.case-meta p {
+  margin-bottom: 0.5rem;
+}
+
+
+/* ==================== CASE STUDY NAVIGATION ==================== */
+
+.case-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+
+/* ==================== PROJECT GALLERIES ==================== */
+
+.case-gallery {
+  margin: 1.5rem 0;
+  align-items: start;
+}
+
+.case-figure {
+  margin: 1.5rem 0;
+  min-width: 0;
+  padding: 0.75rem;
+  background: var(--lavender);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.case-gallery .case-figure {
+  margin: 0;
+}
+
+.case-figure img {
+  object-fit: contain;
+  background: var(--foam);
+}
+
+.case-gallery .case-figure img {
+  aspect-ratio: 16 / 10;
+}
+
+
+/* ==================== FIGURE CAPTIONS ==================== */
+
+.case-figure figcaption {
+  padding: 0.65rem 0.25rem 0;
+  overflow-wrap: anywhere;
+}
+
+
+/* ==================== CASE STUDY BUTTONS ==================== */
+
+.case-study > .button-row {
+  margin-top: 2rem;
+}
+
+.case-study .btn {
+  white-space: normal;
+  text-align: center;
+}
+
+
+/* ==================== CASE STUDY TYPOGRAPHY ==================== */
+
+.case-study h1 {
+  font-size: clamp(2.4rem, 7vw, 5.6rem);
+  overflow-wrap: anywhere;
+}
+
+
+/* ============================================================
+   RESPONSIVE DESIGN — MOBILE
+   ============================================================ */
+
+@media (max-width: 650px) {
+
+  .case-study {
+    padding: 0 1rem;
+  }
+
+  .case-gallery .case-figure img {
+    aspect-ratio: auto;
+  }
+
+}

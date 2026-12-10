@@ -884,6 +884,10 @@ li {
 
 
 .home-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--foam);
   max-width: 1150px;
   margin: auto;
   padding: 1.4rem 1.5rem;
